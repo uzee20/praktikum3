@@ -137,7 +137,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 <body>
 
 <div class="card">
-    <h2>✏ Edit Mahasiswa</h2>
+    <h2>Edit Mahasiswa</h2>
 
     <form method="POST">
         <div class="form-group">
